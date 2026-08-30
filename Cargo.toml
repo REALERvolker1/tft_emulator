@@ -2,5 +2,16 @@
 name = "tft_emulator"
 version = "0.1.0"
 edition = "2024"
+description = "SDL3 emulator for common TFT LCD controllers"
+repository = "https://github.com/REALERvolker1/tft_emulator"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+keywords = ["embedded", "emulator", "lcd", "sdl3", "tft"]
+categories = ["emulators"]
 
 [dependencies]
+clap = { version = "4", features = ["derive"] }
+sdl3 = { version = "0.18.4", features = ["use-pkg-config"] }
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
